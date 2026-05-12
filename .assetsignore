@@ -1,0 +1,7 @@
+.git/
+.wrangler/
+worker.js
+wrangler.toml
+.gitignore
+README.md
+PROJECT_NOTES.md
